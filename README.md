@@ -25,11 +25,21 @@
 - **Media flyout** with the cover, title, controls and a progress bar you can click, and a "now playing" card when the track changes.
 - **Video previews**: for YouTube in your browser, the cover fades into real frames from the video, flipping like a GIF.
 - **Volume mixer** for every app on every output device. Right-click an app to send it to a different output.
-- **Mic mute**: press **Pause** (or a shortcut you record in Settings) to mute your microphone in every app at once. A small "Muted" badge stays on screen until you unmute; click it to unmute.
-- **Bluetooth headset battery** next to the volume, for headsets that report it.
+- **Mic mute**: press **Pause** (or a shortcut you record in Settings) to mute your microphone in every app at once. A small "Muted" badge with your microphone's name stays on screen until you unmute; click it to unmute.
+- **Bluetooth headset battery** next to the volume, for headsets that report it. When one runs low (20% or less), a badge says which headset it is and shrinks to a small icon after a few seconds.
 - **Caps, Num and Scroll Lock** flyouts, and **brightness** for laptops and DDC/CI monitors.
 - **Stays out of games**: nothing pops up over a fullscreen game, and it never takes focus.
-- **Light**: about 60 MB of memory at idle and practically no CPU.
+- **Light**: a fully native interface (no embedded browser) and practically no CPU at idle.
+
+<p align="center">
+  <img src="docs/screenshots/player.png" width="400" alt="Media flyout">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/lock.png" width="220" alt="Caps Lock flyout">
+  <img src="docs/screenshots/mic-badge.png" width="270" alt="Mic muted badge">
+  <img src="docs/screenshots/battery.png" width="270" alt="Low headset battery badge">
+</p>
 
 <p align="center">
   <img src="docs/screenshots/mixer.png" width="300" alt="Volume mixer">
