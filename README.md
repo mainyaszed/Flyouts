@@ -6,7 +6,7 @@
 
 <p align="center">
   Volume, media and lock-key flyouts, a per-app volume mixer and a mic mute key for Windows.<br>
-  One small app that replaces Windows' own flyouts and stays out of your games.
+  One small app that replaces Windows' own flyouts.
 </p>
 
 <p align="center">
@@ -28,11 +28,11 @@
 - **Mic mute**: press **Pause** (or a shortcut you record in Settings) to mute your microphone in every app at once. A small "Muted" badge with your microphone's name stays on screen until you unmute; click it to unmute.
 - **Bluetooth headset battery** next to the volume, for headsets that report it. When one runs low (20% or less), a badge says which headset it is and shrinks to a small icon after a few seconds.
 - **Caps, Num and Scroll Lock** flyouts, and **brightness** for laptops and DDC/CI monitors.
-- **Stays out of games**: nothing pops up over a fullscreen game, and it never takes focus.
 - **Light**: a fully native interface (no embedded browser) and practically no CPU at idle.
 
 <p align="center">
-  <img src="docs/screenshots/player.png" width="400" alt="Media flyout">
+  <img src="docs/screenshots/player.png" width="400" alt="Media flyout, Frost style">
+  <img src="docs/screenshots/player-midnight.png" width="376" alt="Media flyout, Midnight style">
 </p>
 
 <p align="center">
